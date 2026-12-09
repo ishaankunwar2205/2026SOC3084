@@ -20,3 +20,7 @@ int main(void) {
     putchar('\n');
     return 0;
 }
+
+/* Enter a string (up to 199 characters): Hello World
+Length of string = 11
+String in reverse order = dlroW olleH */
