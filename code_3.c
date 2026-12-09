@@ -18,3 +18,6 @@ int main()
 
     return 0;
 }
+
+/* Hello, this line is printed
+Sum of x and y = 30 */
