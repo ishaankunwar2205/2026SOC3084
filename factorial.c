@@ -24,3 +24,6 @@ int main(void) {
     printf("Factorial of %d = %llu\n", n, factorial(n));
     return 0;
 }
+
+/* Enter a non-negative integer (0-20): 5
+Factorial of 5 = 120 */
