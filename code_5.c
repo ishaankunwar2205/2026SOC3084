@@ -16,3 +16,6 @@ int main()
 
     return 0;
 }
+
+/* Enter a number: 24
+24 is EVEN */
