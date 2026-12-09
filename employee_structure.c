@@ -38,3 +38,26 @@ int main(void) {
 
     return 0;
 }
+/* Enter number of employees (1-100): 2
+
+Enter details of employee 1
+Employee ID: 101
+Name (without spaces): Rahul
+Salary: 25000
+
+Enter details of employee 2
+Employee ID: 102
+Name (without spaces): Amit
+Salary: 30000
+
+Employee Information
+
+Employee 1
+ID: 101
+Name: Rahul
+Salary: 25000.00
+
+Employee 2
+ID: 102
+Name: Amit
+Salary: 30000.00 */
