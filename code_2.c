@@ -14,3 +14,5 @@ int main()
 
     return 0;
 }
+/* Enter three numbers: 10 20 30
+Average of 10.00, 20.00 and 30.00 is = 20.00 */
