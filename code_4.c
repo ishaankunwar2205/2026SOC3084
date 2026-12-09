@@ -23,3 +23,9 @@ int main()
 
     return 0;
 }
+
+/* a + b * c        = 20
+(a + b) * c      = 30
+a / b * c        = 4
+a - b + c        = 7
+a % b + c * 3    = 6 */
