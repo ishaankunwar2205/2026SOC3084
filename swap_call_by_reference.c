@@ -18,3 +18,7 @@ int main(void) {
 
     return 0;
 }
+
+/* Enter two integers: 10 20
+Before swapping: x = 10, y = 20
+After swapping: x = 20, y = 10 */
