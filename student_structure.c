@@ -36,3 +36,19 @@ int main(void) {
 
     return 0;
 }
+
+/* Enter roll number: 101
+Enter student name (without spaces): Ishaan
+Enter marks in 3 subjects:
+85
+90
+95
+
+Student Details
+Roll Number: 101
+Name: Ishaan
+Subject 1 Marks: 85.00
+Subject 2 Marks: 90.00
+Subject 3 Marks: 95.00
+Total Marks: 270.00
+Average Marks: 90.00 */
