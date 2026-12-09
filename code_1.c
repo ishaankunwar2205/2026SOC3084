@@ -32,3 +32,18 @@ int main()
 
     return 0;
 }
+
+/* 
+Enter your name: Ishaan
+Enter your age: 18
+Enter your marks: 85.5
+Enter your grade: A
+Enter your percentage: 85.50
+
+----- Your Details -----
+Name       : Ishaan
+Age        : 18
+Marks      : 85.50
+Grade      : A
+Percentage : 85.50
+*/
